@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> from</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 id="heading"> Subbmit your information </h2>
+    <hr>
+    <hr>
+    <br>
+    <form action="">
+        <label for="name"> Full Name :</label>
+        <input type="text" id="name" name="name" value="" placeholder="Full name" required>
+        <br>
+        <br>
+        <label for="Roll">Roll :</label>
+        <input type="text" id="Roll" name="Roll" value="" placeholder="enter your roll" required>
+        <br>
+        <br>
+        <label for="Reg:"> Regtration :</label>
+        <input type="text" id="Reg" name="Reg" value="" placeholder="enter your reg:">
+        <br>
+        <br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" value="" placeholder="@gamil.com" required>
+
+
+        <label for="mobole nm">Phone :</label>
+        <select name="country c" id="">
+            <option value="+880">+880</option>
+            <option value="+990">+990</option>
+            <option value="+110">+110</option>
+            <option value="+780">+780</option>
+        </select> 
+        <input type="text" id="mobile nm" name="Phone" placeholder="0123456789" required>   
+        <br>
+        <br>
+         Gender :
+        <input type="radio" id="radio" name="Gender" value="Male">
+        <label for="radio">Male</label>
+        <input type="radio" name="Gender" id="femele" value="Femele">
+        <label for="radio"> Femele</label>
+        <input type="radio" name="Gender" id="Other" value="Other">
+        <label for="radio"> Other</label>
+        <br>
+        <br>
+        <label for="birthday">Date of Birth : </label>
+        <input type="date" id="birthday" placeholder="date of birth">
+        <br>
+        <br>
+
+        Religion:
+        <input type="radio" id="hin" name="re" required>
+        <label for="hin">Hindhu</label>
+        <input type="radio" id="mus" name="re" required>
+        <label for="mus"> muslim</label>
+        <input type="radio" id="Other" name="re" required>
+        <label for="other">Other</label>
+
+        <br>
+        <br>
+        <label for="img">Images :</label>
+        <input type="file" id="img" name="photo" required>
+        <br>
+        <br>
+         Expriences :
+         <input type="checkbox" id="ch" name="html" required>
+         <label for="ch">.html</label>
+         <input type="checkbox" id="ch" name="css" required>
+         <label for="ch">.css</label>
+         <input type="checkbox" id="ch" name="xml" required>
+         <label for="ch">.xml</label>
+
+         <br>
+         <br>
+         <textarea name="about your" id="about" rows="10" cols="50" placeholder="about yours"></textarea>
+         <br>
+         <br>
+         <input type="submit" value="send">
+         <input type="reset" value="reset">
+         <br><br>
+         
+         <marquee behavior="" direction=""> Thank you for submit information</marquee>
+    </form>
+
+</body>
+</html>
